@@ -24,5 +24,10 @@ git clone git://github.com/quick2wire/quick2wire-gpio-admin.git ~/gpio-admin && 
 make
 sudo make install
 
+sudo npm install -g forever
+
 ## Install Boiler-pi
 git clone https://github.com/ltempier/boiler-pi.git
+cd boiler-pi
+npm install
+
